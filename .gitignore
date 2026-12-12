@@ -1,0 +1,50 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+venv311/
+env/
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+*.zip
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Backup files
+*_backup.py
+test_voice.py
